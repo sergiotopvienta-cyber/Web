@@ -1,0 +1,33 @@
+{
+  "name": "moistg4ng-login",
+  "version": "1.0.0",
+  "description": "MOI$T G4NG Login Page - Modern Authentication System",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve -s . -l 3000",
+    "build": "echo 'Build completed - Static files ready for deployment'",
+    "dev": "serve -s . -l 3000 --watch",
+    "preview": "serve -s . -l 3000"
+  },
+  "keywords": [
+    "login",
+    "authentication",
+    "moistg4ng",
+    "railway",
+    "static-site"
+  ],
+  "author": "MOI$T G4NG",
+  "license": "MIT",
+  "dependencies": {
+    "serve": "^14.2.1"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/moistg4ng/login.git"
+  },
+  "homepage": "https://moistg4ng.com/login"
+}
